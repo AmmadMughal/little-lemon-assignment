@@ -16,6 +16,6 @@ Front-end capstone assignment — a restaurant website built as a course capston
 2. Open the project folder
 3. Follow the setup / run instructions inside the extracted project
 
-## Author
+## About this project
 
-Ammad Mughal — https://github.com/AmmadMughal
+A front-end capstone project for a restaurant website, built to practise real-world frontend skills.
